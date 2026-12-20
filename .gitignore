@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+google-play-key.json
+key.properties
+dist/
+app_factory.json
